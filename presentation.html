@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>DraftOracle - Cloud9 x JetBrains Hackathon</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.0.4/reset.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.0.4/reveal.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.0.4/theme/black.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Rajdhani:wght@500;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --hextech-blue: #0ac8b9;
+            --hextech-gold: #c8aa6e;
+            --void-purple: #7a31f6;
+            --dark-bg: #091428;
+            --dark-overlay: rgba(9, 20, 40, 0.85);
+        }
+        
+        body {
+            background-color: var(--dark-bg);
+        }
+        
+        .reveal {
+            font-family: 'Inter', sans-serif;
+            color: #f0f0f0;
+        }
+        
+        .reveal h1, .reveal h2, .reveal h3, .reveal h4 {
+            font-family: 'Rajdhani', sans-serif;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        
+        .reveal h1 {
+            color: var(--hextech-blue);
+            text-shadow: 0 0 20px rgba(10, 200, 185, 0.5);
+        }
+        
+        .accent {
+            color: var(--hextech-gold);
+        }
+        
+        .highlight {
+            color: var(--hextech-blue);
+            font-weight: bold;
+        }
+        
+        .gradient-text {
+            background: linear-gradient(to right, var(--hextech-blue), var(--void-purple));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        .card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(10, 200, 185, 0.2);
+            border-radius: 12px;
+            padding: 2rem;
+            margin: 1rem 0;
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+        }
+        
+        .stat-box {
+            display: inline-block;
+            width: 30%;
+            margin: 0 1%;
+        }
+        
+        .stat-number {
+            font-size: 3rem;
+            font-family: 'Rajdhani', sans-serif;
+            color: var(--hextech-gold);
+            font-weight: 700;
+        }
+        
+        /* Code blocks */
+        .reveal pre {
+            background: #1e1e1e;
+            border-radius: 8px;
+            border: 1px solid #333;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+        
+        .reveal pre code {
+            font-family: 'JetBrains Mono', monospace;
+            padding: 20px;
+        }
+
+        /* Custom decorative lines */
+        .separator {
+            height: 2px;
+            background: linear-gradient(90deg, transparent, var(--hextech-gold), transparent);
+            margin: 2rem auto;
+            width: 50%;
+        }
+    </style>
+</head>
+<body>
+    <div class="reveal">
+        <div class="slides">
+            
+            <!-- Slide 1: Intro -->
+            <section data-background-gradient="radial-gradient(circle at center, #1a2a47 0%, #091428 100%)">
+                <h1 style="font-size: 4em; margin-bottom: 0;">DRAFT<span style="color:white">ORACLE</span></h1>
+                <div class="separator"></div>
+                <h3 class="accent">AI-Powered Drafting Assistant</h3>
+                <p>Cloud9 x JetBrains Hackathon</p>
+                <p style="font-size: 0.6em; opacity: 0.7; margin-top: 3rem;">Use arrow keys to navigate</p>
+            </section>
+
+            <!-- Slide 2: The Problem -->
+            <section>
+                <h2 class="highlight">The Challenge</h2>
+                <div style="display: flex; justify-content: center; align-items: center; margin-top: 2rem;">
+                    <div class="stat-box">
+                        <div class="stat-number">167+</div>
+                        <div>Champions</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-number">30s</div>
+                        <div>Per Pick</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-number">∞</div>
+                        <div>Synergies</div>
+                    </div>
+                </div>
+                <p style="margin-top: 3rem; font-size: 1.2em;">
+                    "Human intuition isn't enough when thousands of data points collide."
+                </p>
+            </section>
+
+            <!-- Slide 3: The Tech Stack -->
+            <section>
+                <h2>The Archive <span class="accent">Stack</span></h2>
+                <div class="card">
+                    <ul style="list-style: none; padding: 0;">
+                        <li style="margin-bottom: 1.5rem;">
+                            <span class="highlight">⚡ FastAPI</span>
+                            <br>Async backend for real-time performance
+                        </li>
+                        <li style="margin-bottom: 1.5rem;">
+                            <span class="highlight">📊 GRID Esports API</span>
+                            <br>Historical match data ingestion
+                        </li>
+                        <li style="margin-bottom: 1.5rem;">
+                            <span class="highlight">🐍 JetBrains PyCharm</span>
+                            <br>Built with the ultimate Python IDE
+                        </li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- Slide 4: Architecture -->
+            <section>
+                <h2>System Architecture</h2>
+                <div class="r-stack">
+                    <img class="fragment" src="https://mermaid.ink/img/pako:eNp1kMtqwzAQRX9FzKqF_IAdCgkE2m4K3XRREHo1HsVS7JGUQhD_e-W4KaQrdTwz986RNHqjTfGBWvO9uFA79lgweJ9yQxYc6v5Gk8OH-y_N0F7ZwdDA7y-1wSM0aK8-wIIp_kAPaM0v-B7dYEgVra-wJk_Oq8-w_6Q2l7R4g4H8yR_Y85dY-iF-Q4NWO3Rop39p00M1l3_4w5V0Z5JGV0q6k5KSSu1WStqfpKTuJCV1JympNymp20npv500-k7S6H8luTxXl0n6A3sCXv0?type=png" alt="Architecture Diagram">
+                </div>
+            </section>
+
+            <!-- Slide 5: The Math -->
+            <section>
+                <h2>The Math Behind It</h2>
+                <div class="card" style="text-align: left;">
+                    <h4 class="accent">Synergy Engine</h4>
+                    <pre><code class="python">def compute_synergy(win_rate, total_games):
+    # Wilson Score Interval for confidence
+    z = 1.96 # 95% confidence
+    phat = win_rate
+    n = total_games
+    # ... calculates lower bound ...
+    return confidence_score</code></pre>
+                    <p style="font-size: 0.8em; margin-top: 1rem;">
+                        We don't just use win rates. We use <span class="highlight">statistical confidence</span> to recommend picks that actually work.
+                    </p>
+                </div>
+            </section>
+
+            <!-- Slide 6: Demo Scene -->
+            <section>
+                <h2>Live Demo Scenario</h2>
+                <div style="display: flex; justify-content: space-around; margin-top: 2rem;">
+                    <div style="flex: 1;">
+                        <h4 style="color: #ff4d4d;">Enemy Team</h4>
+                        <div class="card">
+                            <p>🦊 Ahri (Mid)</p>
+                            <p>🥊 Vi (Jungle)</p>
+                        </div>
+                    </div>
+                    <div style="flex: 0.2; display: flex; align-items: center; justify-content: center;">
+                        <h1 style="margin: 0;">VS</h1>
+                    </div>
+                    <div style="flex: 1;">
+                        <h4 style="color: #0ac8b9;">DraftOracle Suggests</h4>
+                        <div class="card fragment">
+                            <h3 class="gradient-text">⛓️ SYLAS</h3>
+                            <ul style="font-size: 0.6em; text-align: left;">
+                                <li>✅ Hard counters Ahri in lane</li>
+                                <li>✅ Steals Vi's ultimate</li>
+                                <li>✅ S-Tier Meta Pick</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Slide 7: Outro -->
+            <section data-background-gradient="radial-gradient(circle at center, #1a2a47 0%, #091428 100%)">
+                <h2 class="gradient-text">THE SKY'S THE LIMIT</h2>
+                <div class="separator"></div>
+                <p>Thank you Cloud9 & JetBrains</p>
+                <div style="margin-top: 3rem;">
+                    <a href="#" style="color: var(--hextech-blue); text-decoration: none; border: 1px solid var(--hextech-blue); padding: 10px 20px; border-radius: 5px;">
+                        github.com/StartYourBuild
+                    </a>
+                </div>
+            </section>
+
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.0.4/reveal.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.0.4/plugin/highlight/highlight.min.js"></script>
+    <script>
+        Reveal.initialize({
+            controls: true,
+            progress: true,
+            center: true,
+            hash: true,
+            transition: 'slide', // none/fade/slide/convex/concave/zoom
+            plugins: [ RevealHighlight ]
+        });
+    </script>
+</body>
+</html>
